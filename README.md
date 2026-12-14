@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Kiran Khayamali</h1>
-<h3 align="center">A passionate Computer Engineering Student and a MERN Stack developer</h3>
+<h3 align="center">Graduate Computer Engineer | Building Software Solutions</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kirankhayamali&label=Profile%20views&color=0e75b6&style=flat" alt="kirankhayamali" /> </p>
 
-- 🌱 I’m currently building some random projects for practicing MERN stack.
+- 🌱 Learning, experimenting, and building full-stack applications with a variety of modern technologies.
 
 - 📫 How to reach me **kirankhayamali@gmail.com**
 
